@@ -1,8 +1,9 @@
-# Úvodní stránka
+# Uvítací stránka
 ### Issues
-- [ ] Vytvořeno issue pro vytvoření stránky
-- [ ] Vytvořeno issue pro design stránky
-- [ ] Vytvořen testing 
+- [x] Vytvořeno issue pro vytvoření stránky
+- [x] Vytvořeno issue pro wireframe stránky
+- [x] Vytvořeno issue pro design stránky
+- [x] Vytvořen testing 
 ### Funkčnost
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
@@ -10,9 +11,10 @@
 - [ ] Fungující
 # Přihlášení
 ### Issues
-- [ ] Vytvořeno issue pro vytvoření stránky
-- [ ] Vytvořeno issue pro design stránky
-- [ ] Vytvořen testing 
+- [x] Vytvořeno issue pro vytvoření stránky
+- [x] Vytvořeno issue pro wireframe stránky
+- [x] Vytvořeno issue pro design stránky
+- [x] Vytvořen testing 
 ### Funkčnost
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
@@ -20,9 +22,10 @@
 - [ ] Fungující
 # Registrace
 ### Issues
-- [ ] Vytvořeno issue pro vytvoření stránky
-- [ ] Vytvořeno issue pro design stránky
-- [ ] Vytvořen testing 
+- [x] Vytvořeno issue pro vytvoření stránky
+- [x] Vytvořeno issue pro wireframe stránky
+- [x] Vytvořeno issue pro design stránky
+- [x] Vytvořen testing 
 ### Funkčnost
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
@@ -30,9 +33,10 @@
 - [ ] Fungující
 # Hlavní stránka
 ### Issues
-- [ ] Vytvořeno issue pro vytvoření stránky
-- [ ] Vytvořeno issue pro design stránky
-- [ ] Vytvořen testing 
+- [x] Vytvořeno issue pro vytvoření stránky
+- [x] Vytvořeno issue pro wireframe stránky
+- [x] Vytvořeno issue pro design stránky
+- [x] Vytvořen testing 
 ### Funkčnost
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
@@ -40,9 +44,10 @@
 - [ ] Fungující
 # Nastavení
 ### Issues
-- [ ] Vytvořeno issue pro vytvoření stránky
-- [ ] Vytvořeno issue pro design stránky
-- [ ] Vytvořen testing 
+- [x] Vytvořeno issue pro vytvoření stránky
+- [x] Vytvořeno issue pro wireframe stránky
+- [x] Vytvořeno issue pro design stránky
+- [x] Vytvořen testing 
 ### Funkčnost
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
@@ -50,9 +55,10 @@
 - [ ] Fungující
 # Profil
 ### Issues
-- [ ] Vytvořeno issue pro vytvoření stránky
-- [ ] Vytvořeno issue pro design stránky
-- [ ] Vytvořen testing 
+- [x] Vytvořeno issue pro vytvoření stránky
+- [x] Vytvořeno issue pro wireframe stránky
+- [x] Vytvořeno issue pro design stránky
+- [x] Vytvořen testing 
 ### Funkčnost
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
@@ -60,12 +66,23 @@
 - [ ] Fungující
 # Přidání materiálu
 ### Issues
-- [ ] Vytvořeno issue pro vytvoření stránky
-- [ ] Vytvořeno issue pro design stránky
+- [x] Vytvořeno issue pro vytvoření stránky
+- [x] Vytvořeno issue pro wireframe stránky
+- [x] Vytvořeno issue pro design stránky
 - [ ] Vytvořen testing 
 ### Funkčnost
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
 - [ ] Fungující
-
+# Nápověda
+### Issues
+- [x] Vytvořeno issue pro vytvoření stránky
+- [x] Vytvořeno issue pro wireframe stránky
+- [x] Vytvořeno issue pro design stránky
+- [x] Vytvořen testing 
+### Funkčnost
+- [ ] Vytvořena stránka
+- [ ] Vytvořený design
+- [ ] Otestováno
+- [ ] Fungující
