@@ -1,34 +1,34 @@
-Úvodní stránka
+## Úvodní stránka
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
 - [ ] Fungující
-Přihlášení
+## Přihlášení
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
 - [ ] Fungující
-Registrace
+## Registrace
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
 - [ ] Fungující
-Hlavní stránka
+## Hlavní stránka
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
 - [ ] Fungující
-Nastavení
+## Nastavení
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
 - [ ] Fungující
-Profil
+## Profil
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
 - [ ] Fungující
-Přidání materiálu
+## Přidání materiálu
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
