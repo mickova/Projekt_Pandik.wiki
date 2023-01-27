@@ -1,34 +1,59 @@
-## Úvodní stránka
+# Úvodní stránka
+### Issues
+- [ ] Vytvořeno issue pro vytvoření stránky
+- [ ] Vytvořeno issue pro design stránky
+- [ ] Vytvořen testing 
+### Funkčnost
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
 - [ ] Fungující
-## Přihlášení
+# Přihlášení
+### Issues
+- [ ] Vytvořeno issue pro vytvoření stránky
+- [ ] Vytvořeno issue pro design stránky
+- [ ] Vytvořen testing 
+### Funkčnost
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
 - [ ] Fungující
-## Registrace
+# Registrace
+### Issues
+- [ ] Vytvořeno issue pro vytvoření stránky
+- [ ] Vytvořeno issue pro design stránky
+- [ ] Vytvořen testing 
+### Funkčnost
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
 - [ ] Fungující
-## Hlavní stránka
+# Hlavní stránka
+### Issues
+- [ ] Vytvořeno issue pro vytvoření stránky
+- [ ] Vytvořeno issue pro design stránky
+- [ ] Vytvořen testing 
+### Funkčnost
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
 - [ ] Fungující
-## Nastavení
+# Nastavení
+### Issues
+- [ ] Vytvořeno issue pro vytvoření stránky
+- [ ] Vytvořeno issue pro design stránky
+- [ ] Vytvořen testing 
+### Funkčnost
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
 - [ ] Fungující
-## Profil
+# Profil
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
 - [ ] Fungující
-## Přidání materiálu
+# Přidání materiálu
 - [ ] Vytvořena stránka
 - [ ] Vytvořený design
 - [ ] Otestováno
