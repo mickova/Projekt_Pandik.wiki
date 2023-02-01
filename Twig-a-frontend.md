@@ -25,3 +25,11 @@ Cesta <code> {{asset('js/js.js')}} </code> odkazuje do složky <code> public/js<
 Import zůstává stejný. Prostě link s href odkazující na internet
 
 <code> < link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous"/> </code>
+
+## Formuláře
+
+Symfony/Form generuje vlastní formuláře, proto je trochu těžší je upravovat, protože v HTML nejsou vidět. Místo toho vidíte <br>
+<code> {{ form_start(RegisterForm) }} {{ form_end(RegisterForm) }}</code>
+
+Pokud se ale podíváte v prohlížeči do F12, tak uvidíte formulář s atributem name. Ten můžete v cssku upravit. <br>
+https://www.w3schools.com/css/css_attribute_selectors.asp
