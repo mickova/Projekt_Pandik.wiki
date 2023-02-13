@@ -2,6 +2,8 @@
 
 ### Poznámka
 Kvůli githubu mají všechny html tagy na začátku před "<" mezeru, jinak to nešlo, tak bacha na kopírování
+Css vkládejte do složky public/css
+Javascript do složky public/js
 
 ## Info
 Twig je templatovací systém a proto může být občas zrádný. <br>
