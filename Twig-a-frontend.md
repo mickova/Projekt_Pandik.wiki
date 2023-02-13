@@ -35,3 +35,24 @@ Symfony/Form generuje vlastní formuláře, proto je trochu těžší je upravov
 
 Pokud se ale podíváte v prohlížeči do F12, tak uvidíte formulář s atributem name. Ten můžete v cssku upravit. <br>
 https://www.w3schools.com/css/css_attribute_selectors.asp
+
+# Struktura CSS souborů
+Jaké soubory v sobě co mají
+
+## Layout.scss
+Mají defaultně všechny stránky, proto se jedná převážně o pevné blokové elementy jako <div>, <main>, <html> a <body>.
+
+## Aside.scss
+Postranní bar s tématy
+
+## Homepage.scss
+Tam možná nic ještě moc není, bude pro stránku homepage.
+
+## Profile.scss
+CSSko pro stránku profilu.
+
+## Pages.scss
+Budou ve výsledu použity pro všechny stránky. Momentálně to jenom extérmně buguje cache a vůbec nenačítá, takže ignorujte, pls
+ 
+## Variables.scss
+Proměnné, které můžete využít
